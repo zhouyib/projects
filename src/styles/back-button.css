@@ -1,0 +1,37 @@
+/* 统一返回按钮样式 */
+.back-btn {
+  position: absolute;
+  left: 16px;
+  top: 16px;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-primary);
+  opacity: 0.8;
+  transition: opacity var(--transition-fast);
+  z-index: 10;
+  padding: 2px;
+}
+
+.back-btn:hover {
+  opacity: 1;
+}
+
+.back-btn svg {
+  width: 20px;
+  height: 20px;
+}
+
+/* 页面标题样式 - 为返回按钮留出空间 */
+.page-header-title {
+  padding-left: 48px; /* 为返回按钮留出足够空间 */
+  margin: 0;
+}
+
+.page-header-sub {
+  padding-left: 48px; /* 为返回按钮留出足够空间 */
+  margin: 0;
+  display: block;
+}
